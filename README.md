@@ -118,7 +118,7 @@ Essa estrutura permite sair rapidamente de uma **visão executiva** para uma an�
 
 ## 📷 Preview do Dashboard
 
-![Dashboard Power BI](images/painel.png.jpeg)
+![Dashboard Power BI](imagens/painel.png.jpeg)
 
 > O dashboard utiliza uma interface em tema escuro, priorizando contraste, legibilidade e destaque dos principais indicadores.
 
